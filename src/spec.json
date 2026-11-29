@@ -1,0 +1,251 @@
+{
+  "title": "Inventario degli arredi scolastici",
+  "description": "Catalogo per consultare e aggiornare arredi inventati, con aula, quantità e stato di conservazione.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "arredi-per-aula",
+      "title": "Arredi per aula",
+      "description": "Catalogo degli arredi organizzato per categoria e stato.",
+      "metrics": [
+        {
+          "label": "Articoli catalogati",
+          "value": "48"
+        },
+        {
+          "label": "In buono stato",
+          "value": "31"
+        },
+        {
+          "label": "Da verificare",
+          "value": "11"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Banchi",
+          "Aula Lumo",
+          "24",
+          "Buono"
+        ],
+        [
+          "Sedie",
+          "Aula Lumo",
+          "25",
+          "Buono"
+        ],
+        [
+          "Armadi",
+          "Aula Lumo",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "Tavoli",
+          "Aula Vela",
+          "4",
+          "Buono"
+        ],
+        [
+          "Sedie",
+          "Aula Vela",
+          "22",
+          "Da riparare"
+        ],
+        [
+          "Lavagne",
+          "Aula Nubi",
+          "1",
+          "Buono"
+        ],
+        [
+          "Banchi",
+          "Aula Nubi",
+          "20",
+          "Da verificare"
+        ],
+        [
+          "Armadi",
+          "Aula Nubi",
+          "3",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "inventario-per-locale",
+      "title": "Inventario per locale",
+      "description": "Riepilogo delle dotazioni presenti nei diversi spazi della scuola.",
+      "metrics": [
+        {
+          "label": "Locali censiti",
+          "value": "6"
+        },
+        {
+          "label": "Quantità complessiva",
+          "value": "126"
+        },
+        {
+          "label": "Interventi da valutare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Locale",
+        "Categoria principale",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Aula Lumo",
+          "Banchi",
+          "24",
+          "Buono"
+        ],
+        [
+          "Aula Vela",
+          "Sedie",
+          "22",
+          "Da riparare"
+        ],
+        [
+          "Aula Nubi",
+          "Banchi",
+          "20",
+          "Da verificare"
+        ],
+        [
+          "Laboratorio Rugiada",
+          "Tavoli",
+          "6",
+          "Buono"
+        ],
+        [
+          "Biblioteca Brina",
+          "Scaffali",
+          "8",
+          "Buono"
+        ],
+        [
+          "Sala Ginestra",
+          "Sedie",
+          "18",
+          "Da verificare"
+        ],
+        [
+          "Aula Corallo",
+          "Armadi",
+          "2",
+          "Buono"
+        ],
+        [
+          "Laboratorio Foschia",
+          "Sgabelli",
+          "12",
+          "Da riparare"
+        ]
+      ],
+      "form": [
+        "Locale",
+        "Categoria principale",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "stato-di-conservazione",
+      "title": "Stato di conservazione",
+      "description": "Elenco degli arredi che richiedono attenzione o risultano utilizzabili.",
+      "metrics": [
+        {
+          "label": "Buono",
+          "value": "31"
+        },
+        {
+          "label": "Da verificare",
+          "value": "11"
+        },
+        {
+          "label": "Da riparare",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Armadi",
+          "Aula Lumo",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "Sedie",
+          "Aula Vela",
+          "22",
+          "Da riparare"
+        ],
+        [
+          "Banchi",
+          "Aula Nubi",
+          "20",
+          "Da verificare"
+        ],
+        [
+          "Tavoli",
+          "Laboratorio Rugiada",
+          "6",
+          "Buono"
+        ],
+        [
+          "Scaffali",
+          "Biblioteca Brina",
+          "8",
+          "Buono"
+        ],
+        [
+          "Sedie",
+          "Sala Ginestra",
+          "18",
+          "Da verificare"
+        ],
+        [
+          "Armadi",
+          "Aula Corallo",
+          "2",
+          "Buono"
+        ],
+        [
+          "Sgabelli",
+          "Laboratorio Foschia",
+          "12",
+          "Da riparare"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
